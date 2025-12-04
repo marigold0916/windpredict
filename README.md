@@ -1,0 +1,1 @@
+This code was created for personal learning purposes by studying the work from: https://www.kaggle.com/code/majidmh/wind-speed-prediction-regression
